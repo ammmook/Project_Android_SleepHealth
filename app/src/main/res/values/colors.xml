@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Theme Colors -->
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="primary_light">#C5CAE9</color>
+    <color name="accent_color">#536DFE</color>
+
+    <!-- Background Colors -->
+    <color name="background_color">#F5F7FF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Sleep Status Colors -->
+    <color name="good_sleep">#43A047</color>
+    <color name="average_sleep">#FFA000</color>
+    <color name="poor_sleep">#E53935</color>
+    <color name="warning_color">#F44336</color>
+
+    <!-- Sleep Graph Colors -->
+    <color name="deep_sleep">#3949AB</color>
+    <color name="light_sleep">#7986CB</color>
+    <color name="rem_sleep">#5C6BC0</color>
+    <color name="awake">#C5CAE9</color>
+
+    <!-- Dark Mode Colors (Optional) -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_card_background">#1F1F1F</color>
+    <color name="dark_text_primary">#FFFFFF</color>
+    <color name="dark_text_secondary">#B0B0B0</color>
+</resources>

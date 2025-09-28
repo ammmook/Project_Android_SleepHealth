@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921425567050",
+    "project_id": "it411-project-19558",
+    "storage_bucket": "it411-project-19558.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921425567050:android:2164c9d509dda55faa75b3",
+        "android_client_info": {
+          "package_name": "th.ac.mju.itsci.project_sleephealth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPyBve64MPh-WUU85vFQWvU2CGxjKQ_pw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

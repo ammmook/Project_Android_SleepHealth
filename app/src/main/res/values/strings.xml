@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Project_SleepHealth</string>
+
+    <!--URL-->
+    <string name="root_url">http://172.20.10.2:8080/WebserviceSleepHealth</string>
+    <string name="user_sleep_url">/user/getSleepData</string>
+    <string name="save_sleep_data_url">/user/addWithSleep</string>
+    <string name="sleeps_by_date_url">/user/getSleepDataByDate</string>
+    <string name="delete_sleep_data_url">/user/deleteSleepData</string>
+
+    <!--ERROR-->
+    <string name="global">Error,please try again.</string>
+</resources>
