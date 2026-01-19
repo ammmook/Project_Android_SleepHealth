@@ -46,6 +46,19 @@
 
 ---
 
+## 🔗 Backend Repository (Web Service)
+
+แอปพลิเคชันนี้ทำงานร่วมกับ Web Service เพื่อประมวลผลข้อมูลการนอนที่แม่นยำ (เปรียบเสมือนสมองของแอป) คุณสามารถดู Source Code ฝั่ง Server ได้ที่นี่:
+
+<div align="center">
+  <a href="https://github.com/ammmook/Project_Android_SleepHealth_Webservice">
+    <img src="https://img.shields.io/badge/Go_to_Web_Service_Repo-FFD1DC?style=for-the-badge&logo=github&logoColor=black" alt="Backend Repo" />
+  </a>
+  <p><i>(คลิกเพื่อไปยังส่วนประมวลผลและเชื่อมต่อฐานข้อมูล)</i></p>
+</div>
+
+---
+
 ## 📱 ภาพตัวอย่างแอปพลิเคชัน (Screenshots)
 
 <div align="center">
@@ -71,12 +84,11 @@
 * **Mobile App:**
     * 🤖 **Android Studio** (Java) - Native Development
 * **Backend & API:**
-    * ☕ **Java Web Service** - จัดการ Logic การคำนวณต่างๆ
+    * ☕ **[Java Web Service](https://github.com/ammmook/Project_Android_SleepHealth_Webservice)** - จัดการ Logic การคำนวณต่างๆ *(Click to view code)*
     * 🔗 **RESTful API** - เชื่อมต่อระหว่างแอปและฐานข้อมูล
 * **Database:**
     * ⚡ **Supabase** - Real-time database สำหรับบางฟีเจอร์
     * 🐬 **MySQL Workbench** - ฐานข้อมูลหลักในการเก็บ User และ Log การนอน
-
 
 ---
 
